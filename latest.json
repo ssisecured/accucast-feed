@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:41:12-05:00",
+  "generatedAt": "2026-12-27T00:11:19-05:00",
   "stations": [
     {
       "id": "station-1",
@@ -60,6 +60,14 @@
       "lowObservedAt": "2026-12-25T12:35:00+00:00"
     },
     {
+      "stationId": "station-2",
+      "date": "2026-12-26",
+      "highF": 54.1,
+      "lowF": 28.6,
+      "highObservedAt": "2026-12-26T20:45:00+00:00",
+      "lowObservedAt": "2026-12-26T10:05:00+00:00"
+    },
+    {
       "stationId": "station-1",
       "date": "2026-12-21",
       "highF": 68.4,
@@ -98,6 +106,14 @@
       "lowF": 30.4,
       "highObservedAt": "2026-12-25T21:30:00+00:00",
       "lowObservedAt": "2026-12-25T13:00:00+00:00"
+    },
+    {
+      "stationId": "station-1",
+      "date": "2026-12-26",
+      "highF": 56.5,
+      "lowF": 28.0,
+      "highObservedAt": "2026-12-26T22:00:00+00:00",
+      "lowObservedAt": "2026-12-26T12:36:46+00:00"
     }
   ],
   "forecasts": [
@@ -295,8 +311,8 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2026-12-27",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 44.0,
       "lowF": 36.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
@@ -305,8 +321,8 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2026-12-28",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 53.0,
       "lowF": 35.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
@@ -315,8 +331,8 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2026-12-29",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 50.0,
       "lowF": 28.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
@@ -325,8 +341,8 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2026-12-30",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 50.0,
       "lowF": 26.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
@@ -335,8 +351,8 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2026-12-31",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 51.0,
       "lowF": 29.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
@@ -345,8 +361,8 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2027-01-01",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 55.0,
       "lowF": 32.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
@@ -355,10 +371,20 @@
       "stationId": "station-1",
       "provider": "Tempest",
       "forecastDate": "2027-01-02",
-      "issuedAt": "2026-12-27T04:00:30+00:00",
-      "capturedAt": "2026-12-27T04:00:30+00:00",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
       "highF": 54.0,
       "lowF": 34.0,
+      "summary": "Tempest baseline from existing forecast accuracy store"
+    },
+    {
+      "stationId": "station-1",
+      "provider": "Tempest",
+      "forecastDate": "2027-01-03",
+      "issuedAt": "2026-12-27T04:30:30+00:00",
+      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "highF": 50.0,
+      "lowF": 33.0,
       "summary": "Tempest baseline from existing forecast accuracy store"
     },
     {
@@ -425,8 +451,8 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-27",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T04:45:30+00:00",
+      "capturedAt": "2026-12-27T04:45:30+00:00",
       "highF": 42.6,
       "lowF": 34.2,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -435,8 +461,8 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-28",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 55.0,
       "lowF": 32.7,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -445,8 +471,8 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-29",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 47.3,
       "lowF": 32.8,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -455,8 +481,8 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-30",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 50.9,
       "lowF": 30.9,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -465,8 +491,8 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-31",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 52.5,
       "lowF": 33.9,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -475,8 +501,8 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2027-01-01",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 55.7,
       "lowF": 37.2,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -485,10 +511,20 @@
       "stationId": "station-1",
       "provider": "Open-Meteo",
       "forecastDate": "2027-01-02",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 65.0,
       "lowF": 47.4,
+      "summary": "Open-Meteo baseline from existing forecast accuracy store"
+    },
+    {
+      "stationId": "station-1",
+      "provider": "Open-Meteo",
+      "forecastDate": "2027-01-03",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
+      "highF": 52.9,
+      "lowF": 37.8,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
     },
     {
@@ -685,8 +721,8 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-27",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T04:45:30+00:00",
+      "capturedAt": "2026-12-27T04:45:30+00:00",
       "highF": 41.7,
       "lowF": 36.7,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -695,8 +731,8 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-28",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 47.1,
       "lowF": 34.4,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -705,8 +741,8 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-29",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 43.3,
       "lowF": 34.5,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -715,8 +751,8 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-30",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 50.8,
       "lowF": 32.3,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -725,8 +761,8 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2026-12-31",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 53.9,
       "lowF": 36.4,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -735,8 +771,8 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2027-01-01",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 51.8,
       "lowF": 43.6,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
@@ -745,10 +781,20 @@
       "stationId": "station-2",
       "provider": "Open-Meteo",
       "forecastDate": "2027-01-02",
-      "issuedAt": "2026-12-27T04:30:30+00:00",
-      "capturedAt": "2026-12-27T04:30:30+00:00",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
       "highF": 55.7,
       "lowF": 48.1,
+      "summary": "Open-Meteo baseline from existing forecast accuracy store"
+    },
+    {
+      "stationId": "station-2",
+      "provider": "Open-Meteo",
+      "forecastDate": "2027-01-03",
+      "issuedAt": "2026-12-27T05:00:30+00:00",
+      "capturedAt": "2026-12-27T05:00:30+00:00",
+      "highF": 52.4,
+      "lowF": 40.2,
       "summary": "Open-Meteo baseline from existing forecast accuracy store"
     }
   ]
